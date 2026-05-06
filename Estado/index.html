@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pluma Inteligente</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+
+<h1>Simulación  de pluma inteligente</h1>
+
+<div id="panel">
+    <h2 id="estado">Iniciando...</h2>
+
+    <div id="semaforo">
+        <div class="luz rojo"></div>
+        <div class="luz amarillo"></div>
+        <div class="luz verde"></div>
+    </div>
+
+    <div id="carretera">
+        <div id="auto"></div>
+    </div>
+    <button onclick="sim.iniciar()">Iniciar</button>
+
+</div>
+
+
+<!-- sonidos -->
+<audio id="sonidoSubir" src="https://www.soundjay.com/mechanical/mechanical-clank-1.mp3"></audio>
+<audio id="sonidoError" src="https://www.soundjay.com/button/beep-10.mp3"></audio>
+<audio id="sonidoAlerta" src="https://www.soundjay.com/button/beep-07.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
